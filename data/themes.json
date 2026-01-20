@@ -1,0 +1,34 @@
+{
+  "themes": [
+    {
+      "id": "strawberry",
+      "name": "Strawberry ✿",
+      "vars": {
+        "--bg": "#fff7fb",
+        "--accent": "#ff77b7",
+        "--accent2": "#7a6cff",
+        "--text": "#2d1f2a"
+      }
+    },
+    {
+      "id": "matcha",
+      "name": "Matcha ♡",
+      "vars": {
+        "--bg": "#f6fff7",
+        "--accent": "#48c78e",
+        "--accent2": "#6b86ff",
+        "--text": "#143026"
+      }
+    },
+    {
+      "id": "sky",
+      "name": "Sky ☁",
+      "vars": {
+        "--bg": "#f7fbff",
+        "--accent": "#4ab8ff",
+        "--accent2": "#ff77b7",
+        "--text": "#132331"
+      }
+    }
+  ]
+}
